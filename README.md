@@ -157,7 +157,7 @@ languages: ["Verilog", "SystemVerilog", "C++", "Python", "Bash", "Tcl"]
 ### Contribution City
 
 <div align="center">
-  <a href="https://github.com/Shubham-Gotawade">
-    <img width="100%" src="https://raw.githubusercontent.com/Shubham-Gotawade/Shubham-Gotawade/output/contribution-city.svg" alt="3D Contribution City" />
+  <a href="https://github.com/Shubham-Gotawade?tab=overview">
+    <img width="100%" src="https://raw.githubusercontent.com/Shubham-Gotawade/Shubham-Gotawade/output/contribution-city.svg?v=2" alt="2D to 3D Contribution City" />
   </a>
 </div>
