@@ -158,6 +158,6 @@ languages: ["Verilog", "SystemVerilog", "C++", "Python", "Bash", "Tcl"]
 
 <div align="center">
   <a href="https://github.com/Shubham-Gotawade?tab=overview">
-    <img width="100%" src="https://raw.githubusercontent.com/Shubham-Gotawade/Shubham-Gotawade/output/contribution-city.svg?v=2" alt="2D to 3D Contribution City" />
+    <img width="100%" src="https://raw.githubusercontent.com/Shubham-Gotawade/Shubham-Gotawade/output/contribution-city.svg?v=3" alt="2D to 3D Contribution City" />
   </a>
 </div>
