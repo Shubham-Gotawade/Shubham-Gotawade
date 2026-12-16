@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220" fill="none">
+  <defs>
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2027" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .float {
+        animation: floatAnim 4s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .shadow {
+        animation: shadowAnim 4s ease-in-out infinite;
+        transform-origin: 130px 196px;
+      }
+      .blink {
+        animation: blinkAnim 4.5s infinite;
+        transform-origin: center 92px;
+      }
+      .pulse {
+        animation: pulseAnim 2.4s ease-in-out infinite;
+      }
+      .orbit {
+        animation: orbitAnim 6s linear infinite;
+        transform-origin: 130px 102px;
+      }
+      @keyframes floatAnim {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes shadowAnim {
+        0%, 100% { transform: scale(1); opacity: 0.45; }
+        50% { transform: scale(0.82); opacity: 0.22; }
+      }
+      @keyframes blinkAnim {
+        0%, 92%, 100% { transform: scaleY(1); }
+        96% { transform: scaleY(0.1); }
+      }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes orbitAnim {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle Circuit Backdrop -->
+  <rect x="8" y="8" width="244" height="204" rx="20" fill="url(#bgGlow)" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M26 48 H54 L66 60" stroke="#1e3a5f" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="26" cy="48" r="2.5" fill="#38bdf8" class="pulse"/>
+  <path d="M234 52 H206 L194 64" stroke="#1e3a5f" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="234" cy="52" r="2.5" fill="#38bdf8" class="pulse"/>
+  <path d="M32 168 H62 L74 156" stroke="#1e3a5f" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="32" cy="168" r="2.5" fill="#0284c7" class="pulse"/>
+  <path d="M228 164 H198 L186 152" stroke="#1e3a5f" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="228" cy="164" r="2.5" fill="#0284c7" class="pulse"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="130" cy="192" rx="42" ry="7" fill="#38bdf8" opacity="0.3" class="shadow"/>
+
+  <!-- Orbiting Silicon Bit -->
+  <g class="orbit">
+    <circle cx="130" cy="24" r="3" fill="#38bdf8" filter="url(#glow)"/>
+  </g>
+
+  <!-- Floating Character -->
+  <g class="float">
+    <!-- Antenna -->
+    <line x1="130" y1="36" x2="130" y2="52" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="130" cy="33" r="5" fill="url(#cyanGrad)" filter="url(#glow)" class="pulse"/>
+
+    <!-- Ears / Side Nodes -->
+    <rect x="74" y="78" width="8" height="24" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+    <rect x="178" y="78" width="8" height="24" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+
+    <!-- Head Chassis -->
+    <rect x="82" y="52" width="96" height="72" rx="22" fill="#161b22" stroke="#334155" stroke-width="2"/>
+
+    <!-- Visor Screen -->
+    <rect x="92" y="64" width="76" height="48" rx="14" fill="#090d16" stroke="#1e3a5f" stroke-width="1.5"/>
+
+    <!-- Blinking Cyan Eyes -->
+    <g class="blink" filter="url(#glow)">
+      <rect x="108" y="80" width="12" height="16" rx="6" fill="#38bdf8"/>
+      <rect x="140" y="80" width="12" height="16" rx="6" fill="#38bdf8"/>
+    </g>
+
+    <!-- Minimal Mouth Wave -->
+    <path d="M122 103 Q130 107 138 103" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+
+    <!-- Torso / Silicon Core -->
+    <rect x="96" y="130" width="68" height="44" rx="16" fill="#161b22" stroke="#334155" stroke-width="2"/>
+    <!-- Microchip Emblem on Chest -->
+    <rect x="119" y="142" width="22" height="20" rx="4" fill="#090d16" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="125" y="147" width="10" height="10" rx="2" fill="#38bdf8" class="pulse"/>
+    <!-- Chip Pins -->
+    <line x1="114" y1="147" x2="119" y2="147" stroke="#38bdf8" stroke-width="1.2"/>
+    <line x1="114" y1="157" x2="119" y2="157" stroke="#38bdf8" stroke-width="1.2"/>
+    <line x1="141" y1="147" x2="146" y2="147" stroke="#38bdf8" stroke-width="1.2"/>
+    <line x1="141" y1="157" x2="146" y2="157" stroke="#38bdf8" stroke-width="1.2"/>
+
+    <!-- Floating Arms -->
+    <rect x="76" y="136" width="12" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect x="172" y="136" width="12" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  </g>
+</svg>
