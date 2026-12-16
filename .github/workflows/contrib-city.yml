@@ -28,9 +28,15 @@ jobs:
         run: python3 scripts/generate_contrib_city.py dist/contribution-city.svg
 
       - name: Publish SVG to output branch
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: output
-          publish_dir: ./dist
-          force_orphan: true
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp dist/contribution-city.svg /tmp/contribution-city.svg
+          git checkout --orphan output-build
+          git reset --hard
+          mkdir -p .
+          cp /tmp/contribution-city.svg ./contribution-city.svg
+          git add contribution-city.svg
+          git commit -m "Update contribution-city SVG"
+          git push -f origin HEAD:output
