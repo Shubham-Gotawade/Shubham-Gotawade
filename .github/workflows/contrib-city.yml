@@ -35,7 +35,6 @@ jobs:
           cp dist/contribution-city.svg /tmp/contribution-city.svg
           git checkout --orphan output-build
           git reset --hard
-          mkdir -p .
           cp /tmp/contribution-city.svg ./contribution-city.svg
           git add contribution-city.svg
           git commit -m "Update contribution-city SVG"
