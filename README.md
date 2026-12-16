@@ -151,3 +151,13 @@ languages: ["Verilog", "SystemVerilog", "C++", "Python", "Bash", "Tcl"]
     <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:0f2027,100:1b3b4b&height=110&section=footer" alt="Footer Banner" />
   </a>
 </div>
+
+---
+
+### Contribution City
+
+<div align="center">
+  <a href="https://github.com/Shubham-Gotawade">
+    <img width="100%" src="https://raw.githubusercontent.com/Shubham-Gotawade/Shubham-Gotawade/output/contribution-city.svg" alt="3D Contribution City" />
+  </a>
+</div>
