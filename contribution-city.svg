@@ -1,0 +1,88 @@
+<svg width="1000" height="430" viewBox="0 0 1000 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040710"/>
+      <stop offset="55%" stop-color="#060A16"/>
+      <stop offset="100%" stop-color="#040711"/>
+    </linearGradient>
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#94A3B8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#040710" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cityUnderGlow" cx="50%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#1D4ED8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#040710" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bgGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#172033" stroke-width="0.55" stroke-opacity="0.42"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="999" height="429" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes riseOnce {
+      0% { opacity: 0; transform: scaleY(0.01); }
+      18% { opacity: 1; }
+      100% { opacity: 1; transform: scaleY(1); }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1000" height="430" fill="url(#bgSky)"/>
+    <rect width="1000" height="430" fill="url(#bgGrid)"/>
+    <ellipse cx="480" cy="316" rx="440" ry="130" fill="url(#cityUnderGlow)"/>
+
+    <circle cx="665" cy="76" r="0.76" fill="#E2E8F0" fill-opacity="0.25"/><circle cx="747" cy="150" r="1.20" fill="#E2E8F0" fill-opacity="0.43"/><circle cx="534" cy="108" r="0.76" fill="#E2E8F0" fill-opacity="0.35"/><circle cx="762" cy="150" r="0.65" fill="#E2E8F0" fill-opacity="0.39"/><circle cx="696" cy="131" r="1.09" fill="#E2E8F0" fill-opacity="0.35"/><circle cx="795" cy="173" r="1.31" fill="#E2E8F0" fill-opacity="0.77"/><circle cx="527" cy="184" r="0.87" fill="#E2E8F0" fill-opacity="0.36"/><circle cx="907" cy="128" r="0.98" fill="#E2E8F0" fill-opacity="0.45"/><circle cx="896" cy="128" r="0.98" fill="#E2E8F0" fill-opacity="0.50"/><circle cx="580" cy="108" r="0.65" fill="#E2E8F0" fill-opacity="0.33"/><circle cx="725" cy="65" r="0.87" fill="#E2E8F0" fill-opacity="0.37"/><circle cx="566" cy="176" r="1.20" fill="#E2E8F0" fill-opacity="0.42"/><circle cx="946" cy="170" r="0.87" fill="#E2E8F0" fill-opacity="0.40"/><circle cx="939" cy="155" r="0.87" fill="#E2E8F0" fill-opacity="0.28"/><circle cx="485" cy="121" r="1.31" fill="#E2E8F0" fill-opacity="0.32"/><circle cx="893" cy="155" r="0.98" fill="#E2E8F0" fill-opacity="0.75"/><circle cx="803" cy="146" r="1.31" fill="#E2E8F0" fill-opacity="0.70"/><circle cx="500" cy="156" r="0.76" fill="#E2E8F0" fill-opacity="0.50"/><circle cx="657" cy="85" r="1.09" fill="#E2E8F0" fill-opacity="0.49"/><circle cx="682" cy="168" r="1.31" fill="#E2E8F0" fill-opacity="0.79"/><circle cx="543" cy="84" r="1.20" fill="#E2E8F0" fill-opacity="0.27"/><circle cx="866" cy="107" r="0.87" fill="#E2E8F0" fill-opacity="0.74"/><circle cx="799" cy="59" r="1.09" fill="#E2E8F0" fill-opacity="0.79"/><circle cx="682" cy="192" r="0.65" fill="#E2E8F0" fill-opacity="0.82"/><circle cx="659" cy="137" r="0.87" fill="#E2E8F0" fill-opacity="0.27"/><circle cx="597" cy="126" r="0.98" fill="#E2E8F0" fill-opacity="0.26"/><circle cx="578" cy="136" r="0.98" fill="#E2E8F0" fill-opacity="0.43"/><circle cx="498" cy="181" r="0.87" fill="#E2E8F0" fill-opacity="0.71"/><circle cx="551" cy="95" r="1.09" fill="#E2E8F0" fill-opacity="0.34"/><circle cx="548" cy="119" r="0.98" fill="#E2E8F0" fill-opacity="0.64"/><circle cx="603" cy="92" r="1.20" fill="#E2E8F0" fill-opacity="0.45"/><circle cx="938" cy="145" r="0.65" fill="#E2E8F0" fill-opacity="0.49"/><circle cx="920" cy="136" r="1.31" fill="#E2E8F0" fill-opacity="0.33"/><circle cx="683" cy="110" r="0.98" fill="#E2E8F0" fill-opacity="0.65"/><circle cx="640" cy="102" r="0.65" fill="#E2E8F0" fill-opacity="0.44"/><circle cx="649" cy="71" r="1.20" fill="#E2E8F0" fill-opacity="0.35"/><circle cx="522" cy="179" r="0.87" fill="#E2E8F0" fill-opacity="0.76"/><circle cx="759" cy="60" r="0.65" fill="#E2E8F0" fill-opacity="0.53"/><circle cx="803" cy="175" r="1.31" fill="#E2E8F0" fill-opacity="0.75"/><circle cx="525" cy="111" r="0.98" fill="#E2E8F0" fill-opacity="0.27"/><circle cx="539" cy="170" r="0.98" fill="#E2E8F0" fill-opacity="0.40"/><circle cx="506" cy="158" r="0.98" fill="#E2E8F0" fill-opacity="0.50"/><circle cx="706" cy="97" r="1.09" fill="#E2E8F0" fill-opacity="0.29"/><circle cx="757" cy="184" r="1.31" fill="#E2E8F0" fill-opacity="0.47"/>
+
+    <circle cx="941" cy="103" r="38" fill="url(#moonHalo)"/>
+    <path d="M 947 93.5 A 12.5 12.5 0 1 0 950.5 111.5 A 9.6 9.6 0 1 1 947 93.5 Z" fill="#F8FAFC"/>
+
+    <text x="24" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" letter-spacing="0.2">
+      <tspan fill="#22D3EE">~/</tspan><tspan fill="#F8FAFC">contribution-city</tspan>
+    </text>
+    <text x="974" y="40" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" letter-spacing="1">// 03</text>
+
+    <line x1="24" y1="51" x2="974" y2="51" stroke="#164E63" stroke-width="1"/>
+    <line x1="24" y1="51" x2="132" y2="51" stroke="#22D3EE" stroke-width="2.4"/>
+
+    <text x="24" y="85" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
+      <tspan fill="#4ADE80" font-weight="700">$</tspan>
+      <tspan fill="#94A3B8"> render-city --last 365d </tspan>
+      <tspan fill="#475569"># one building per day</tspan>
+    </text>
+
+    <text x="974" y="176" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
+      <tspan fill="#38BDF8" font-weight="700">0</tspan>
+      <tspan fill="#94A3B8"> contributions · last 365 days</tspan>
+    </text>
+    <text x="974" y="198" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">
+      <tspan fill="#64748B">busiest day </tspan>
+      <tspan fill="#F8FAFC" font-weight="700">—</tspan>
+      <tspan fill="#94A3B8"> · 0</tspan>
+    </text>
+    <text x="974" y="219" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">0 active days</text>
+
+    <polygon points="172.6,237.8 100.2,296.7 100.2,304.7 172.6,245.8" fill="#0D121D"/>
+    <polygon points="100.2,296.7 819.8,406.7 819.8,414.7 100.2,304.7" fill="#141B29"/>
+    <polygon points="172.6,237.8 892.2,347.8 819.8,406.7 100.2,296.7" fill="#171E2C" stroke="#1E293B" stroke-width="0.8"/>
+    <line x1="174.0" y1="241.2" x2="884.2" y2="349.8" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="164.6" y1="248.8" x2="874.8" y2="357.4" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="155.2" y1="256.4" x2="865.4" y2="365.1" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="145.8" y1="264.1" x2="856.0" y2="372.8" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="136.4" y1="271.8" x2="846.6" y2="380.4" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="127.0" y1="279.4" x2="837.2" y2="388.1" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="117.6" y1="287.1" x2="827.8" y2="395.7" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="108.2" y1="294.7" x2="818.4" y2="403.4" stroke="#1F2937" stroke-width="0.55" stroke-opacity="0.7"/><line x1="174.0" y1="241.2" x2="108.2" y2="294.7" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="187.4" y1="243.2" x2="121.6" y2="296.8" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="200.8" y1="245.2" x2="135.0" y2="298.8" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="214.2" y1="247.3" x2="148.4" y2="300.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="227.6" y1="249.4" x2="161.8" y2="302.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="241.0" y1="251.4" x2="175.2" y2="304.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="254.4" y1="253.4" x2="188.6" y2="307.0" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="267.8" y1="255.5" x2="202.0" y2="309.1" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="281.2" y1="257.6" x2="215.4" y2="311.1" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="294.6" y1="259.6" x2="228.8" y2="313.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="308.0" y1="261.7" x2="242.2" y2="315.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="321.4" y1="263.7" x2="255.6" y2="317.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="334.8" y1="265.8" x2="269.0" y2="319.3" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="348.2" y1="267.8" x2="282.4" y2="321.4" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="361.6" y1="269.9" x2="295.8" y2="323.4" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="375.0" y1="271.9" x2="309.2" y2="325.5" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="388.4" y1="273.9" x2="322.6" y2="327.5" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="401.8" y1="276.0" x2="336.0" y2="329.6" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="415.2" y1="278.1" x2="349.4" y2="331.6" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="428.6" y1="280.1" x2="362.8" y2="333.7" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="442.0" y1="282.2" x2="376.2" y2="335.7" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="455.4" y1="284.2" x2="389.6" y2="337.8" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="468.8" y1="286.2" x2="403.0" y2="339.8" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="482.2" y1="288.3" x2="416.4" y2="341.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="495.6" y1="290.4" x2="429.8" y2="343.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="509.0" y1="292.4" x2="443.2" y2="346.0" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="522.4" y1="294.4" x2="456.6" y2="348.0" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="535.8" y1="296.5" x2="470.0" y2="350.1" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="549.2" y1="298.6" x2="483.4" y2="352.1" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="562.6" y1="300.6" x2="496.8" y2="354.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="576.0" y1="302.7" x2="510.2" y2="356.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="589.4" y1="304.7" x2="523.6" y2="358.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="602.8" y1="306.8" x2="537.0" y2="360.3" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="616.2" y1="308.8" x2="550.4" y2="362.4" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="629.6" y1="310.9" x2="563.8" y2="364.4" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="643.0" y1="312.9" x2="577.2" y2="366.5" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="656.4" y1="314.9" x2="590.6" y2="368.5" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="669.8" y1="317.0" x2="604.0" y2="370.6" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="683.2" y1="319.1" x2="617.4" y2="372.6" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="696.6" y1="321.1" x2="630.8" y2="374.7" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="710.0" y1="323.2" x2="644.2" y2="376.7" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="723.4" y1="325.2" x2="657.6" y2="378.8" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="736.8" y1="327.2" x2="671.0" y2="380.8" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="750.2" y1="329.3" x2="684.4" y2="382.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="763.6" y1="331.4" x2="697.8" y2="384.9" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="777.0" y1="333.4" x2="711.2" y2="387.0" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="790.4" y1="335.4" x2="724.6" y2="389.0" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="803.8" y1="337.5" x2="738.0" y2="391.1" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="817.2" y1="339.6" x2="751.4" y2="393.1" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="830.6" y1="341.6" x2="764.8" y2="395.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="844.0" y1="343.7" x2="778.2" y2="397.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="857.4" y1="345.7" x2="791.6" y2="399.2" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="870.8" y1="347.8" x2="805.0" y2="401.3" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/><line x1="884.2" y1="349.8" x2="818.4" y2="403.4" stroke="#1F2937" stroke-width="0.5" stroke-opacity="0.55"/>
+
+    
+
+    <g transform="translate(24, 396)">
+      <text x="0" y="9.5" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">quiet</text>
+      <rect x="48" y="0" width="10" height="10" rx="1.5" fill="#171E2C"/>
+      <rect x="61" y="0" width="10" height="10" rx="1.5" fill="#1E3A8A"/>
+      <rect x="74" y="0" width="10" height="10" rx="1.5" fill="#2563EB"/>
+      <rect x="87" y="0" width="10" height="10" rx="1.5" fill="#0EA5E9"/>
+      <rect x="100" y="0" width="10" height="10" rx="1.5" fill="#22D3EE"/>
+      <text x="118" y="9.5" fill="#64748B" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">skyscraper</text>
+    </g>
+  </g>
+
+  <rect x="0.6" y="0.6" width="998.8" height="428.8" rx="12" stroke="#1E293B" stroke-width="1"/>
+</svg>
