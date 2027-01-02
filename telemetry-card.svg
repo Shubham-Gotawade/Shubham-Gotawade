@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="202" viewBox="0 0 900 202" role="img" aria-label="Upstream EDA Telemetry">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070a11"/>
+      <stop offset="100%" stop-color="#0c111b"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Panel 1: Upstream PRs -->
+  <rect x="0.5" y="0.5" width="290" height="201" rx="14" fill="url(#tBg)" stroke="#1b2535"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="24" y="27" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="1.2">UPSTREAM PRs</text>
+    <text x="24" y="64" fill="#f8fafc" font-size="31" font-weight="700">17</text>
+    <text x="80" y="53" fill="#cbd5e1" font-size="11.5">merged upstream</text>
+    <text x="80" y="68" fill="#64748b" font-size="10.5">9 open in review</text>
+    <line x1="22" y1="84" x2="268" y2="84" stroke="#182234"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="24" y="112" fill="#cbd5e1" font-size="11">gem5</text><rect x="148" y="103.5" width="102" height="6.5" rx="3.2" fill="#131c2b"/><rect x="148" y="103.5" width="102.0" height="6.5" rx="3.2" fill="#38bdf8"><animate attributeName="width" from="0" to="102.0" dur="1.7s" begin="0.40s" fill="freeze" repeatCount="1" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect><text x="270" y="112" text-anchor="end" fill="#94a3b8" font-size="11">4</text><text x="24" y="134" fill="#cbd5e1" font-size="11">iverilog</text><rect x="148" y="125.5" width="102" height="6.5" rx="3.2" fill="#131c2b"/><rect x="148" y="125.5" width="102.0" height="6.5" rx="3.2" fill="#7dd3fc"><animate attributeName="width" from="0" to="102.0" dur="1.7s" begin="0.58s" fill="freeze" repeatCount="1" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect><text x="270" y="134" text-anchor="end" fill="#94a3b8" font-size="11">4</text><text x="24" y="156" fill="#cbd5e1" font-size="11">OpenSTA</text><rect x="148" y="147.5" width="102" height="6.5" rx="3.2" fill="#131c2b"/><rect x="148" y="147.5" width="76.5" height="6.5" rx="3.2" fill="#2563eb"><animate attributeName="width" from="0" to="76.5" dur="1.7s" begin="0.76s" fill="freeze" repeatCount="1" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect><text x="270" y="156" text-anchor="end" fill="#94a3b8" font-size="11">3</text><text x="24" y="178" fill="#cbd5e1" font-size="11">OpenROAD</text><rect x="148" y="169.5" width="102" height="6.5" rx="3.2" fill="#131c2b"/><rect x="148" y="169.5" width="51.0" height="6.5" rx="3.2" fill="#2563eb"><animate attributeName="width" from="0" to="51.0" dur="1.7s" begin="0.94s" fill="freeze" repeatCount="1" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect><text x="270" y="178" text-anchor="end" fill="#94a3b8" font-size="11">2</text>
+  </g>
+
+  <!-- Panel 2: 365-Day Activity -->
+  <rect x="304.5" y="0.5" width="274" height="201" rx="14" fill="url(#tBg)" stroke="#1b2535"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="326" y="27" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="1.2">ACTIVITY · 365D</text>
+
+    <rect x="324" y="42" width="112" height="66" rx="9" fill="#0d1421" stroke="#182334"/>
+    <text x="336" y="72" fill="#f8fafc" font-size="22" font-weight="700">133</text>
+    <text x="336" y="92" fill="#64748b" font-size="10.5">contributions</text>
+
+    <rect x="446" y="42" width="112" height="66" rx="9" fill="#0d1421" stroke="#182334"/>
+    <text x="458" y="72" fill="#7dd3fc" font-size="22" font-weight="700">33</text>
+    <text x="458" y="92" fill="#64748b" font-size="10.5">active days</text>
+
+    <rect x="324" y="118" width="112" height="66" rx="9" fill="#0d1421" stroke="#182334"/>
+    <text x="336" y="148" fill="#38bdf8" font-size="22" font-weight="700">6d</text>
+    <text x="336" y="168" fill="#64748b" font-size="10.5">current streak</text>
+
+    <rect x="446" y="118" width="112" height="66" rx="9" fill="#0d1421" stroke="#182334"/>
+    <text x="458" y="148" fill="#cbd5e1" font-size="22" font-weight="700">13d</text>
+    <text x="458" y="168" fill="#64748b" font-size="10.5">longest streak</text>
+  </g>
+
+  <!-- Panel 3: 30-Day Velocity Curve (Slower One-Shot Draw) -->
+  <rect x="592.5" y="0.5" width="307" height="201" rx="14" fill="url(#tBg)" stroke="#1b2535"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="612" y="27" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="1.2">VELOCITY · 30D</text>
+    <text x="876" y="27" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5">peak 13/d</text>
+
+    <line x1="604" y1="86" x2="874" y2="86" stroke="#151f2e" stroke-dasharray="3 3"/>
+    <line x1="604" y1="127" x2="874" y2="127" stroke="#151f2e" stroke-dasharray="3 3"/>
+    <line x1="604" y1="168" x2="874" y2="168" stroke="#1b2535"/>
+
+    <polygon points="604.0,168.0 604.0,142.8 613.3,168.0 622.6,142.8 631.9,168.0 641.2,136.5 650.6,130.2 659.9,149.1 669.2,130.2 678.5,155.4 687.8,130.2 697.1,155.4 706.4,161.7 715.7,86.0 725.0,161.7 734.3,142.8 743.7,161.7 753.0,161.7 762.3,168.0 771.6,168.0 780.9,161.7 790.2,168.0 799.5,168.0 808.8,149.1 818.1,168.0 827.4,149.1 836.8,155.4 846.1,123.8 855.4,155.4 864.7,155.4 874.0,155.4 874.0,168.0" fill="url(#sparkFill)" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="1.3s" begin="0.8s" fill="freeze" repeatCount="1"/>
+    </polygon>
+    <polyline points="604.0,142.8 613.3,168.0 622.6,142.8 631.9,168.0 641.2,136.5 650.6,130.2 659.9,149.1 669.2,130.2 678.5,155.4 687.8,130.2 697.1,155.4 706.4,161.7 715.7,86.0 725.0,161.7 734.3,142.8 743.7,161.7 753.0,161.7 762.3,168.0 771.6,168.0 780.9,161.7 790.2,168.0 799.5,168.0 808.8,149.1 818.1,168.0 827.4,149.1 836.8,155.4 846.1,123.8 855.4,155.4 864.7,155.4 874.0,155.4" fill="none" stroke="#38bdf8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"
+              stroke-dasharray="674.2" stroke-dashoffset="674.2">
+      <animate attributeName="stroke-dashoffset" from="674.2" to="0" dur="2.3s" begin="0.45s"
+               fill="freeze" repeatCount="1" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/>
+    </polyline>
+    <circle cx="874.0" cy="155.4" r="3.4" fill="#e0f2fe" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.6s" fill="freeze" repeatCount="1"/>
+    </circle>
+
+    <text x="604" y="186" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Dec 04</text>
+    <text x="874" y="186" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Jan 02</text>
+  </g>
+</svg>
